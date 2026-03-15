@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lídia Rocha | Brand & Web Designer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Inter, sans-serif;
+background:#050505;
+color:white;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+header{
+position:fixed;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 8%;
+background:rgba(0,0,0,0.85);
+backdrop-filter:blur(10px);
+border-bottom:1px solid rgba(255,215,0,0.2);
+z-index:1000;
+}
+
+.logo{
+font-family:Playfair Display;
+font-size:24px;
+color:gold;
+letter-spacing:2px;
+}
+
+nav a{
+color:white;
+margin-left:35px;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:gold;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.9)),
+url("https://images.unsplash.com/photo-1558655146-d09347e92766");
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-family:Playfair Display;
+font-size:70px;
+}
+
+.hero span{
+color:gold;
+}
+
+.hero p{
+margin-top:20px;
+font-size:20px;
+max-width:700px;
+opacity:0.9;
+}
+
+/* BUTTON */
+
+.btn{
+margin-top:35px;
+padding:16px 40px;
+border:1px solid gold;
+color:gold;
+text-decoration:none;
+transition:0.4s;
+}
+
+.btn:hover{
+background:gold;
+color:black;
+}
+
+/* SECTIONS */
+
+section{
+padding:120px 10%;
+}
+
+.section-title{
+font-family:Playfair Display;
+font-size:42px;
+margin-bottom:40px;
+color:gold;
+}
+
+/* SERVICES */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+}
+
+.service-card{
+background:#0f0f0f;
+padding:40px;
+border-radius:10px;
+border:1px solid rgba(255,215,0,0.2);
+transition:0.4s;
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+border-color:gold;
+}
+
+.service-card h3{
+color:gold;
+margin-bottom:10px;
+}
+
+/* PORTFOLIO */
+
+.portfolio{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:40px;
+}
+
+.project{
+overflow:hidden;
+border-radius:10px;
+background:#111;
+}
+
+.project img{
+width:100%;
+height:220px;
+object-fit:cover;
+transition:0.6s;
+}
+
+.project:hover img{
+transform:scale(1.1);
+}
+
+.project h3{
+margin:15px;
+color:gold;
+}
+
+.project p{
+margin:0 15px 20px 15px;
+font-size:14px;
+opacity:0.9;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin-top:10px;
+font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+padding:40px;
+text-align:center;
+border-top:1px solid rgba(255,215,0,0.2);
+background:black;
+}
+
+a{
+color:gold;
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">LÍDIA ROCHA</div>
+
+<nav>
+<a href="#sobre">Sobre</a>
+<a href="#servicos">Serviços</a>
+<a href="#portfolio">Portfólio</a>
+<a href="#contato">Contato</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Web Designer <span>&</span> Brand Designer</h1>
+
+<p>
+Criação de identidade visual estratégica e desenvolvimento de
+websites profissionais com estética moderna e experiência digital
+de alto nível.
+</p>
+
+<a class="btn" href="#portfolio">Ver Projetos</a>
+
+</section>
+
+<section id="sobre">
+
+<h2 class="section-title">Sobre</h2>
+
+<p>
+Designer especializada em identidade visual e desenvolvimento de
+sites institucionais elegantes. Cada projeto é desenvolvido com foco
+em posicionamento de marca, estética visual e experiência digital.
+</p>
+
+</section>
+
+<section id="servicos">
+
+<h2 class="section-title">Serviços</h2>
+
+<div class="services">
+
+<div class="service-card">
+<h3>Web Design</h3>
+<p>Criação de sites modernos, responsivos e visualmente elegantes.</p>
+</div>
+
+<div class="service-card">
+<h3>Identidade Visual</h3>
+<p>Desenvolvimento de logotipo, cores e linguagem visual da marca.</p>
+</div>
+
+<div class="service-card">
+<h3>Brand Strategy</h3>
+<p>Construção estratégica da presença digital da marca.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="portfolio">
+
+<h2 class="section-title">Projetos</h2>
+
+<div class="portfolio">
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0">
+<h3>Site de Maquiadora</h3>
+<p>Website elegante com identidade preta e dourada para marca de maquiagem profissional.</p>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f">
+<h3>Escola de Idiomas</h3>
+<p>Site institucional para aulas de inglês, espanhol e italiano com foco em conversação.</p>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0">
+<h3>Loja de Cestas Naturais</h3>
+<p>Website para encomenda online de cestas de café da manhã e produtos naturais.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contato" class="contact">
+
+<h2 class="section-title">Contato</h2>
+
+<p>Email: lidia.c.leite.rocha@gmail.com</p>
+
+<p>
+Instagram:
+<a href="https://instagram.com/lidia.rocha.lr" target="_blank">
+@lidia.rocha.lr
+</a>
+</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Lídia Rocha Design</p>
+
+</footer>
+
+</body>
+</html>
